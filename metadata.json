@@ -1,6 +1,8 @@
 {
-  "name": "Akanksha Pawar — UX Designer Portfolio",
+  "name": "Remix Akanksha Pawar — UX Designer Portfolio",
   "description": "Where research meets creativity, and ideas become experiences. Personal UI/UX design portfolio of Akanksha Pawar.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
